@@ -1,4 +1,4 @@
-# -_-
+# Graduation thesis
 .....
 # Spatiotemporal Prediction of the Western Pacific Subtropical High Boundary Using ConvLSTM 
 
